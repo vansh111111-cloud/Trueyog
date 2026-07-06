@@ -1,0 +1,131 @@
+/* ========================================= */
+/* TRUE YOG - 404 PAGE */
+/* ========================================= */
+
+.error-section{
+    min-height:100vh;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    background:linear-gradient(135deg,#ffffff,#F6FCF8);
+    position:relative;
+    overflow:hidden;
+    text-align:center;
+}
+
+/* FLOATING SHAPES */
+
+.error-shapes{
+    position:absolute;
+    inset:0;
+    z-index:1;
+}
+
+.error-shapes span{
+    position:absolute;
+    border-radius:50%;
+    background:rgba(31,122,76,.08);
+    animation:float404 8s ease-in-out infinite;
+}
+
+.error-shapes span:nth-child(1){
+    width:200px;
+    height:200px;
+    top:10%;
+    left:10%;
+}
+
+.error-shapes span:nth-child(2){
+    width:150px;
+    height:150px;
+    bottom:15%;
+    right:10%;
+    animation-delay:2s;
+}
+
+.error-shapes span:nth-child(3){
+    width:250px;
+    height:250px;
+    top:50%;
+    right:20%;
+    animation-delay:4s;
+}
+
+@keyframes float404{
+    0%{transform:translateY(0);}
+    50%{transform:translateY(-25px);}
+    100%{transform:translateY(0);}
+}
+
+/* CONTENT */
+
+.error-wrapper{
+    position:relative;
+    z-index:2;
+    max-width:700px;
+    margin:auto;
+    padding:40px;
+}
+
+/* 404 NUMBER */
+
+.error-code{
+    font-size:8rem;
+    font-weight:800;
+    color:#1F7A4C;
+    margin-bottom:10px;
+    letter-spacing:5px;
+}
+
+/* TITLE */
+
+.error-title{
+    font-size:2.5rem;
+    margin-bottom:15px;
+    color:#222;
+}
+
+/* TEXT */
+
+.error-text{
+    font-size:1.1rem;
+    color:#666;
+    line-height:1.9;
+    margin-bottom:30px;
+}
+
+/* BUTTONS */
+
+.error-buttons{
+    display:flex;
+    justify-content:center;
+    gap:15px;
+    flex-wrap:wrap;
+}
+
+.error-buttons a{
+    padding:12px 22px;
+    border-radius:50px;
+    text-decoration:none;
+    font-weight:500;
+    transition:.3s;
+}
+
+.btn-primary{
+    background:#1F7A4C;
+    color:#fff;
+}
+
+.btn-primary:hover{
+    background:#166a40;
+}
+
+.btn-secondary{
+    border:2px solid #1F7A4C;
+    color:#1F7A4C;
+}
+
+.btn-secondary:hover{
+    background:#1F7A4C;
+    color:#fff;
+}
