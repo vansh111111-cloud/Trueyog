@@ -12,6 +12,9 @@ const contactRoute = require("./routes/contact");
 const privacyRoute = require("./routes/privacy");
 const termsRoute = require("./routes/terms");
 const sitemapRoute = require("./routes/sitemap");
+
+app.use(express.json());
+app.use(express.urlencoded({ extended: true }));
 // ===============================
 // View Engine Configuration
 // ===============================
