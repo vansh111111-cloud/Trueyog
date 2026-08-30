@@ -10,7 +10,7 @@
 
     <div class="contact-hero-bg">
 
-        <img src="/images/contact-banner.jpg"
+        <img src="/images/about-banner1.jpg"
              alt="TRUE YOG Contact">
 
         <div class="contact-overlay"></div>
@@ -314,7 +314,7 @@
                                 data-aos="fade-right"
                                 data-aos-duration="1200">
                
-                               <img src="/images/contact-support.jpg"
+                               <img src="/images/hero-yoga.jpg"
                                     alt="TRUE YOG Support">
                
                                <div class="support-card">
@@ -1163,6 +1163,43 @@
                      <script src="/js/main.js"></script>
                      
                      <script src="/js/contact.js"></script>
+
+
+<% if (success) { %>
+
+<div id="successPopup" class="success-popup">
+    <div class="success-popup-content">
+        <div class="success-icon">✓</div>
+
+        <h3>Message Sent Successfully!</h3>
+
+        <p>
+            Thank you for contacting TRUE YOG.
+            We’ll get back to you shortly.
+        </p>
+
+        <button onclick="closeSuccessPopup()">OK</button>
+    </div>
+</div>
+
+<script>
+    function closeSuccessPopup() {
+        document.getElementById("successPopup").classList.remove("show");
+    }
+
+    window.addEventListener("load", () => {
+        document.getElementById("successPopup").classList.add("show");
+
+        // Remove ?success=true from URL
+        window.history.replaceState(
+            {},
+            document.title,
+            "/contact"
+        );
+    });
+</script>
+
+<% } %>
                      
                      </body>
                      
